@@ -1,0 +1,203 @@
+/* App.css contains the main layout styles for the BookExplorer landing page. */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 32px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e1ea;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: #4f4a61;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.navbar a:hover {
+  color: #3d5bff;
+}
+
+/* Hero section styles */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+  padding: 56px 32px;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.hero-eyebrow {
+  margin: 0 0 10px;
+  font-weight: 700;
+  color: #3d5bff;
+}
+
+.hero h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.05;
+}
+
+.hero-copy {
+  margin: 0 0 28px;
+  color: #5c5972;
+  line-height: 1.8;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  background-color: #3d5bff;
+  color: #ffffff;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.hero-card {
+  flex: 1;
+  min-width: 260px;
+  background-color: #f4f6ff;
+  border: 1px solid #e0e3ff;
+  border-radius: 22px;
+  padding: 24px;
+}
+
+.hero-card h2 {
+  margin-top: 0;
+}
+
+.hero-card p {
+  margin: 12px 0 0;
+  color: #5c5972;
+}
+
+/* Features section styles */
+.features,
+.about {
+  padding: 48px 32px;
+}
+
+.features h2,
+.about h2 {
+  margin-top: 0;
+}
+
+.feature-list {
+  display: flex;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.feature-card {
+  flex: 1;
+  padding: 22px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e6e5ee;
+}
+
+.feature-card h3 {
+  margin-top: 0;
+}
+
+.feature-card p {
+  margin: 12px 0 0;
+  color: #5c5972;
+  line-height: 1.7;
+}
+
+/* About section styles */
+.about {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e1ea;
+}
+
+.about p {
+  max-width: 680px;
+  margin-top: 18px;
+  color: #5c5972;
+  line-height: 1.85;
+}
+
+/* Footer styles */
+.footer {
+  padding: 24px 32px;
+  margin-top: auto;
+  background-color: #f8f8fd;
+  border-top: 1px solid #e2e1ea;
+}
+
+.footer p {
+  margin: 0 0 14px;
+  color: #6f6b80;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer-links span {
+  color: #4f4a61;
+  font-size: 0.95rem;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 860px) {
+  .hero {
+    flex-direction: column;
+    text-align: left;
+    padding: 40px 20px;
+  }
+
+  .feature-list {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 30px 18px;
+  }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer {
+    padding: 20px 18px;
+  }
+}
